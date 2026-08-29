@@ -28,6 +28,10 @@
             //int genreNumber = 1;
             //Genre g1 = (Genre)genreNumber;
             //Console.WriteLine(g1); 
+            //===================================================//
+            //question7
+            //Genre genre = Genre.Fiction;
+            //Console.WriteLine(genre.ToString());
 
 
         }
