@@ -14,6 +14,10 @@
             //question3
             //book.Title = "clean code ";
             //Console.WriteLine(book.Title);
+            //=====================================================//
+            //question4
+            //book.Genre = Genre.Science;
+            //Console.WriteLine(book.Genre);
         }
     }
 }
