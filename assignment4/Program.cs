@@ -5,11 +5,15 @@
         static void Main(string[] args)
         {
             //q1
-            //Book book = new Book();
+            Book book = new Book();
             //Console.WriteLine(book.password);
             //========================================//
             //question2
             //Console.WriteLine(book.copiesInStock);
+            //==================================================//
+            //question3
+            //book.Title = "clean code ";
+            //Console.WriteLine(book.Title);
         }
     }
 }
