@@ -37,6 +37,17 @@
             //string genreText = "Science";
             //Genre g2 = (Genre)Enum.Parse(typeof(Genre), genreText);
             //Console.WriteLine(g2);
+            //====================================================//
+            //question9
+            //string genreText2 = "Mystery";
+            //if (Enum.TryParse<Genre>(genreText2, out Genre g3))
+            //{
+            //    Console.WriteLine(g3);
+            //}
+            //else
+            //{
+            //    Console.WriteLine("Unknown genre");
+            //}
 
 
         }
