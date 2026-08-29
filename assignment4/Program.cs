@@ -23,6 +23,12 @@
             //Console.WriteLine((int)Genre.Fiction);     
             //Console.WriteLine((int)Genre.NonFiction);  
             //Console.WriteLine((int)Genre.Science);    
+            //==========================================================//
+            //question6
+            //int genreNumber = 1;
+            //Genre g1 = (Genre)genreNumber;
+            //Console.WriteLine(g1); 
+
 
         }
     }
