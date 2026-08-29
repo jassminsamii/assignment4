@@ -5,7 +5,7 @@
         static void Main(string[] args)
         {
             //q1
-            Book book = new Book();
+            //Book book = new Book();
             //Console.WriteLine(book.password);
             //========================================//
             //question2
@@ -18,6 +18,12 @@
             //question4
             //book.Genre = Genre.Science;
             //Console.WriteLine(book.Genre);
+            //============================================================//
+            //question5
+            //Console.WriteLine((int)Genre.Fiction);     
+            //Console.WriteLine((int)Genre.NonFiction);  
+            //Console.WriteLine((int)Genre.Science);    
+
         }
     }
 }
