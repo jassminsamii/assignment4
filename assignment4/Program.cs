@@ -32,6 +32,11 @@
             //question7
             //Genre genre = Genre.Fiction;
             //Console.WriteLine(genre.ToString());
+            //=================================================//
+            //question8
+            //string genreText = "Science";
+            //Genre g2 = (Genre)Enum.Parse(typeof(Genre), genreText);
+            //Console.WriteLine(g2);
 
 
         }
