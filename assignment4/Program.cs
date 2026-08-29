@@ -8,7 +8,7 @@
             //Book book = new Book();
             //Console.WriteLine(book.password);
             //========================================//
-            //q2
+            //question2
             //Console.WriteLine(book.copiesInStock);
         }
     }
